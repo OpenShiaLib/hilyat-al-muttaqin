@@ -1,0 +1,20 @@
+slug: hilyat-al-muttaqin
+source_id: 13906
+source_key: "13906-fa-helyatol mottaghin"
+title:
+  original: "حليه المتقين"
+  en: "Hilyat al-Muttaqin"
+author:
+  original: "محمدباقر بن محمدتقی علامه مجلسی"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
