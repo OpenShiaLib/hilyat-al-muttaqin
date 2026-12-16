@@ -5,10 +5,10 @@
 | metric | value |
 |---|---|
 | chapters | 219 |
-| blocks | 9037 |
-| source → extracted chars | 1,030,950 → 1,058,689 (0.0% lost) |
+| blocks | 6532 |
+| source → extracted chars | 816,344 → 816,482 (0.0% lost) |
 | print page markers | 827 |
-| footnote refs / bodies | 3235 / 2756 |
+| footnote refs / bodies | 3331 / 3331 |
 
 ## Blocking (0)
 
@@ -16,9 +16,9 @@
 
 ## Warnings (3)
 
+- 101 paragraph(s) shorter than 12 chars — check for fragments
 - 7 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: فهرست مطالب; فهرست منابع
-- 415 footnote reference(s) with no body (first: ch-021: ['3'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
