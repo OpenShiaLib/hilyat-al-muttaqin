@@ -5,7 +5,7 @@
 | metric | value |
 |---|---|
 | chapters | 219 |
-| blocks | 6532 |
+| blocks | 6481 |
 | source → extracted chars | 816,344 → 816,482 (0.0% lost) |
 | print page markers | 827 |
 | footnote refs / bodies | 3331 / 3331 |
@@ -16,7 +16,7 @@
 
 ## Warnings (3)
 
-- 101 paragraph(s) shorter than 12 chars — check for fragments
+- 100 paragraph(s) shorter than 12 chars — check for fragments
 - 7 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: فهرست مطالب; فهرست منابع
 
