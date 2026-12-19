@@ -5,8 +5,8 @@
 | metric | value |
 |---|---|
 | chapters | 219 |
-| blocks | 6481 |
-| source → extracted chars | 816,344 → 816,482 (0.0% lost) |
+| blocks | 6465 |
+| source → extracted chars | 814,364 → 814,502 (0.0% lost) |
 | print page markers | 827 |
 | footnote refs / bodies | 3331 / 3331 |
 
