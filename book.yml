@@ -13,7 +13,7 @@ status: published
 source_frozen: true
 canonical_baseline: "canonical-v1"
 frozen_at: "2026-12-19"
-canonical_fingerprint: "8bb1819baa5c33dde48c4c7a7e52fa2ba54c1e596050c5fc7beedca0b4451989"
+canonical_fingerprint: "c8804c8e1fcd5e1282a714e25d1b0d5301eac341be68cabdcc73f8bca4eb4bd2"
 outputs:
   web: planned   # Astro static site from content/
   pdf: planned   # context-lmtx, printable
